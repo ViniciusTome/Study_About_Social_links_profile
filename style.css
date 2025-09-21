@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --branco: #faf0f0;
+    --background-lista: #444444; 
+    --background-lista-selecionada: #c4e62e;
+
+    --fonte-principal:"Inter", sans-serif;
+}
+
+body {
+    background-color: #111111;
+    margin: 0;
+    padding: 0;
+    /* width: 100vw; Garante que ocupe toda a largura da viewport */
+    height: 100vh;
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+section {
+    height: 800px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    background: #252525;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3%;
+    
+
+}
+
+.circle {
+  background-color: #aaa;
+  border-radius: 50%;
+  width: 175px;
+  height: 175px;
+  overflow: hidden;
+  position: relative;
+  
+}
+
+.circle img {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+
+h1 {
+    color: var(--branco);
+    margin: 0;
+    padding: 0;
+
+}
+
+
+h2 {
+    color: var(--background-lista-selecionada);
+    font-size: 20px;
+    margin: 0;
+
+}
+
+
+p {
+    color: var(--branco);
+    font-size: 22px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+
+.lista {
+    list-style-type: none;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    
+}
+
+.social__media {
+    text-decoration: none;
+    color: var(--branco);
+    font-weight: 700;
+    font-size: 20px;
+    display: block;
+    text-align: center;
+
+    background: var(--background-lista);
+    padding: 15px 120px;
+    margin-right: 30px;
+    border-radius: 6px;
+
+}
+
+.social__media:hover{
+    background-color: var(--background-lista-selecionada);
+    color: black;
+    font-weight: 700;
+    
+}
+
+
+
+@media screen and (max-width: 1024px) {
+    section {
+        height: 900px;
+        width: 650px;
+    }
+
+    .circle {
+        width: 225px;
+        height: 225px;
+    }
+
+    h1{
+        font-size: 36px;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 24px;
+        margin-top: 80px;
+        margin-bottom: 40px;
+    }
+
+    .lista {
+        gap: 15px;
+    }
+
+    .social__media {
+        font-size: 24px;
+    }
+ 
+}
+
+
+@media screen and (max-width: 700px) {
+    section {
+        height: 1200px;
+        width: 750px;
+    }
+
+    .circle {
+        width: 300px;
+        height: 300px;
+    }
+
+    h1{
+        font-size: 52px;
+    }
+
+    h2{
+        font-size: 32px;
+    }
+
+    p {
+        font-size: 28px;
+        margin-top: 80px;
+        margin-bottom: 40px;
+    }
+
+    .lista {
+        gap: 30px;
+    }
+
+    .social__media {
+        font-size: 28px;
+    }
+ 
+}
